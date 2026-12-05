@@ -1,0 +1,14 @@
+{
+ "genere": "2026-12-05T14:35:47+00:00",
+ "derniere_seance": "2026-12-04",
+ "valeurs": 719,
+ "indices": 2,
+ "manquants": [
+  "Acheter-Louer.Fr (FR0014011O84) : 1 séances seulement",
+  "Agrogeneration (FR0010641449) : 0 séances seulement",
+  "Europlasma (FR0014011QJ8) : 1 séances seulement",
+  "Toosla (FR00140062B9) : 0 séances seulement",
+  "Younited Financial (LU2999653251) : 0 séances seulement"
+ ],
+ "manquants_contexte_modele": []
+}
