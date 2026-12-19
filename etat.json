@@ -1,0 +1,27 @@
+{
+ "genere": "2026-12-19T10:58:06+00:00",
+ "derniere_seance": "2026-12-18",
+ "valeurs": 719,
+ "indices": 2,
+ "manquants": [
+  "Acheter-Louer.Fr (FR0014011O84) : 1 séances seulement",
+  "Agrogeneration (FR0010641449) : 0 séances seulement",
+  "Europlasma (FR0014011QJ8) : 1 séances seulement",
+  "Toosla (FR00140062B9) : 0 séances seulement",
+  "Younited Financial (LU2999653251) : 0 séances seulement"
+ ],
+ "manquants_contexte_modele": [
+  "VIXCLS : FRED VIXCLS : HTTP 403",
+  "DCOILBRENTEU : FRED DCOILBRENTEU : HTTP 403",
+  "DEXUSEU : FRED DEXUSEU : HTTP 403",
+  "DEXCHUS : FRED DEXCHUS : HTTP 403",
+  "SP500 : FRED SP500 : HTTP 403",
+  "NASDAQCOM : FRED NASDAQCOM : HTTP 403",
+  "DJIA : FRED DJIA : HTTP 403",
+  "NIKKEI225 : FRED NIKKEI225 : HTTP 403",
+  "PCOPPUSDM : FRED PCOPPUSDM : HTTP 403",
+  "PNGASEUUSDM : FRED PNGASEUUSDM : HTTP 403",
+  "IRLTLT01FRM156N : FRED IRLTLT01FRM156N : HTTP 403",
+  "IRLTLT01DEM156N : FRED IRLTLT01DEM156N : HTTP 403"
+ ]
+}
